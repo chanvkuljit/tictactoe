@@ -1,16 +1,16 @@
 {
+  "homepage": "https://chanvkuljit.github.io/TICTACTOE",
   "name": "react.dev",
   "version": "0.0.0",
   "main": "/src/index.js",
-
-  "homepage": "https://chanvkuljit.github.io/TICTACTOE",
   "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "eject": "react-scripts eject"
+    
   },
   "dependencies": {
     "react": "^19.1.0",
